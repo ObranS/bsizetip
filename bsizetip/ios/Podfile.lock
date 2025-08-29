@@ -1,0 +1,22 @@
+PODS:
+  - bsizetip_plugin (0.0.1):
+    - Flutter
+  - Flutter (1.0.0)
+
+DEPENDENCIES:
+  - bsizetip_plugin (from `.symlinks/plugins/bsizetip_plugin/ios`)
+  - Flutter (from `Flutter`)
+
+EXTERNAL SOURCES:
+  bsizetip_plugin:
+    :path: ".symlinks/plugins/bsizetip_plugin/ios"
+  Flutter:
+    :path: Flutter
+
+SPEC CHECKSUMS:
+  bsizetip_plugin: 4a54e39c4998a1c48d5acc090ab41b58fbab0612
+  Flutter: e0871f40cf51350855a761d2e70bf5af5b9b5de7
+
+PODFILE CHECKSUM: 4305caec6b40dde0ae97be1573c53de1882a07e5
+
+COCOAPODS: 1.16.2

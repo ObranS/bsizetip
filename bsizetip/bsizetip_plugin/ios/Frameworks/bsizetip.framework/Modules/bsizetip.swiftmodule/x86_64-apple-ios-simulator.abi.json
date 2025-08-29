@@ -1,0 +1,1023 @@
+{
+  "ABIRoot": {
+    "kind": "Root",
+    "name": "bsizetip",
+    "printedName": "bsizetip",
+    "children": [
+      {
+        "kind": "TypeDecl",
+        "name": "BBodyParam",
+        "printedName": "BBodyParam",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "height",
+            "printedName": "height",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8bsizetip10BBodyParamV6heightSivp",
+            "mangledName": "$s8bsizetip10BBodyParamV6heightSivp",
+            "moduleName": "bsizetip",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8bsizetip10BBodyParamV6heightSivg",
+                "mangledName": "$s8bsizetip10BBodyParamV6heightSivg",
+                "moduleName": "bsizetip",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "weight",
+            "printedName": "weight",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8bsizetip10BBodyParamV6weightSivp",
+            "mangledName": "$s8bsizetip10BBodyParamV6weightSivp",
+            "moduleName": "bsizetip",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8bsizetip10BBodyParamV6weightSivg",
+                "mangledName": "$s8bsizetip10BBodyParamV6weightSivg",
+                "moduleName": "bsizetip",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(height:weight:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "BBodyParam",
+                "printedName": "bsizetip.BBodyParam",
+                "usr": "s:8bsizetip10BBodyParamV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:8bsizetip10BBodyParamV6height6weightACSi_Sitcfc",
+            "mangledName": "$s8bsizetip10BBodyParamV6height6weightACSi_Sitcfc",
+            "moduleName": "bsizetip",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:8bsizetip10BBodyParamV",
+        "mangledName": "$s8bsizetip10BBodyParamV",
+        "moduleName": "bsizetip",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "BSize",
+        "printedName": "BSize",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "S",
+            "printedName": "S",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(bsizetip.BSize.Type) -> bsizetip.BSize",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "BSize",
+                    "printedName": "bsizetip.BSize",
+                    "usr": "s:8bsizetip5BSizeO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "bsizetip.BSize.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "BSize",
+                        "printedName": "bsizetip.BSize",
+                        "usr": "s:8bsizetip5BSizeO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:8bsizetip5BSizeO1SyA2CmF",
+            "mangledName": "$s8bsizetip5BSizeO1SyA2CmF",
+            "moduleName": "bsizetip"
+          },
+          {
+            "kind": "Var",
+            "name": "M",
+            "printedName": "M",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(bsizetip.BSize.Type) -> bsizetip.BSize",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "BSize",
+                    "printedName": "bsizetip.BSize",
+                    "usr": "s:8bsizetip5BSizeO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "bsizetip.BSize.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "BSize",
+                        "printedName": "bsizetip.BSize",
+                        "usr": "s:8bsizetip5BSizeO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:8bsizetip5BSizeO1MyA2CmF",
+            "mangledName": "$s8bsizetip5BSizeO1MyA2CmF",
+            "moduleName": "bsizetip"
+          },
+          {
+            "kind": "Var",
+            "name": "L",
+            "printedName": "L",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(bsizetip.BSize.Type) -> bsizetip.BSize",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "BSize",
+                    "printedName": "bsizetip.BSize",
+                    "usr": "s:8bsizetip5BSizeO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "bsizetip.BSize.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "BSize",
+                        "printedName": "bsizetip.BSize",
+                        "usr": "s:8bsizetip5BSizeO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:8bsizetip5BSizeO1LyA2CmF",
+            "mangledName": "$s8bsizetip5BSizeO1LyA2CmF",
+            "moduleName": "bsizetip"
+          },
+          {
+            "kind": "Var",
+            "name": "XL",
+            "printedName": "XL",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(bsizetip.BSize.Type) -> bsizetip.BSize",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "BSize",
+                    "printedName": "bsizetip.BSize",
+                    "usr": "s:8bsizetip5BSizeO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "bsizetip.BSize.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "BSize",
+                        "printedName": "bsizetip.BSize",
+                        "usr": "s:8bsizetip5BSizeO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:8bsizetip5BSizeO2XLyA2CmF",
+            "mangledName": "$s8bsizetip5BSizeO2XLyA2CmF",
+            "moduleName": "bsizetip"
+          },
+          {
+            "kind": "Var",
+            "name": "XXL",
+            "printedName": "XXL",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(bsizetip.BSize.Type) -> bsizetip.BSize",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "BSize",
+                    "printedName": "bsizetip.BSize",
+                    "usr": "s:8bsizetip5BSizeO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "bsizetip.BSize.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "BSize",
+                        "printedName": "bsizetip.BSize",
+                        "usr": "s:8bsizetip5BSizeO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:8bsizetip5BSizeO3XXLyA2CmF",
+            "mangledName": "$s8bsizetip5BSizeO3XXLyA2CmF",
+            "moduleName": "bsizetip"
+          },
+          {
+            "kind": "Function",
+            "name": "fromBMI",
+            "printedName": "fromBMI(bmiCalculator:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "BSize",
+                "printedName": "bsizetip.BSize",
+                "usr": "s:8bsizetip5BSizeO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "BMICalculator",
+                "printedName": "bsizetip.BMICalculator",
+                "usr": "s:8bsizetip13BMICalculatorO"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8bsizetip5BSizeO7fromBMI13bmiCalculatorAcA13BMICalculatorO_tFZ",
+            "mangledName": "$s8bsizetip5BSizeO7fromBMI13bmiCalculatorAcA13BMICalculatorO_tFZ",
+            "moduleName": "bsizetip",
+            "static": true,
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "==",
+            "printedName": "==(_:_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "BSize",
+                "printedName": "bsizetip.BSize",
+                "usr": "s:8bsizetip5BSizeO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "BSize",
+                "printedName": "bsizetip.BSize",
+                "usr": "s:8bsizetip5BSizeO"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8bsizetip5BSizeO2eeoiySbAC_ACtFZ",
+            "mangledName": "$s8bsizetip5BSizeO2eeoiySbAC_ACtFZ",
+            "moduleName": "bsizetip",
+            "static": true,
+            "implicit": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Var",
+            "name": "hashValue",
+            "printedName": "hashValue",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8bsizetip5BSizeO9hashValueSivp",
+            "mangledName": "$s8bsizetip5BSizeO9hashValueSivp",
+            "moduleName": "bsizetip",
+            "implicit": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8bsizetip5BSizeO9hashValueSivg",
+                "mangledName": "$s8bsizetip5BSizeO9hashValueSivg",
+                "moduleName": "bsizetip",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "hash",
+            "printedName": "hash(into:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Hasher",
+                "printedName": "Swift.Hasher",
+                "paramValueOwnership": "InOut",
+                "usr": "s:s6HasherV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8bsizetip5BSizeO4hash4intoys6HasherVz_tF",
+            "mangledName": "$s8bsizetip5BSizeO4hash4intoys6HasherVz_tF",
+            "moduleName": "bsizetip",
+            "implicit": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Var",
+            "name": "allCases",
+            "printedName": "allCases",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[bsizetip.BSize]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "BSize",
+                    "printedName": "bsizetip.BSize",
+                    "usr": "s:8bsizetip5BSizeO"
+                  }
+                ],
+                "usr": "s:Sa"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8bsizetip5BSizeO8allCasesSayACGvpZ",
+            "mangledName": "$s8bsizetip5BSizeO8allCasesSayACGvpZ",
+            "moduleName": "bsizetip",
+            "static": true,
+            "implicit": true,
+            "declAttributes": [
+              "Nonisolated"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[bsizetip.BSize]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "BSize",
+                        "printedName": "bsizetip.BSize",
+                        "usr": "s:8bsizetip5BSizeO"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8bsizetip5BSizeO8allCasesSayACGvgZ",
+                "mangledName": "$s8bsizetip5BSizeO8allCasesSayACGvgZ",
+                "moduleName": "bsizetip",
+                "static": true,
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:8bsizetip5BSizeO",
+        "mangledName": "$s8bsizetip5BSizeO",
+        "moduleName": "bsizetip",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CaseIterable",
+            "printedName": "CaseIterable",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "AllCases",
+                "printedName": "AllCases",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[bsizetip.BSize]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "BSize",
+                        "printedName": "bsizetip.BSize",
+                        "usr": "s:8bsizetip5BSizeO"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:s12CaseIterableP",
+            "mangledName": "$ss12CaseIterableP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "bsizetip",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "BSizeTip",
+        "printedName": "BSizeTip",
+        "children": [
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "BSizeTip",
+                "printedName": "bsizetip.BSizeTip",
+                "usr": "s:8bsizetip8BSizeTipC"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:8bsizetip8BSizeTipCACycfc",
+            "mangledName": "$s8bsizetip8BSizeTipCACycfc",
+            "moduleName": "bsizetip",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "calculateByBMI",
+            "printedName": "calculateByBMI(bodySize:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "BSize",
+                "printedName": "bsizetip.BSize",
+                "usr": "s:8bsizetip5BSizeO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "BBodyParam",
+                "printedName": "bsizetip.BBodyParam",
+                "usr": "s:8bsizetip10BBodyParamV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8bsizetip8BSizeTipC14calculateByBMI8bodySizeAA0B0OAA10BBodyParamV_tF",
+            "mangledName": "$s8bsizetip8BSizeTipC14calculateByBMI8bodySizeAA0B0OAA10BBodyParamV_tF",
+            "moduleName": "bsizetip",
+            "isOpen": true,
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "random",
+            "printedName": "random()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "BSize",
+                "printedName": "bsizetip.BSize",
+                "usr": "s:8bsizetip5BSizeO"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8bsizetip8BSizeTipC6randomAA0B0OyF",
+            "mangledName": "$s8bsizetip8BSizeTipC6randomAA0B0OyF",
+            "moduleName": "bsizetip",
+            "isOpen": true,
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "s:8bsizetip8BSizeTipC",
+        "mangledName": "$s8bsizetip8BSizeTipC",
+        "moduleName": "bsizetip",
+        "isOpen": true,
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "BSizeTipImpl",
+        "printedName": "BSizeTipImpl",
+        "children": [
+          {
+            "kind": "Function",
+            "name": "calculateByBMI",
+            "printedName": "calculateByBMI(bodySize:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "BSize",
+                "printedName": "bsizetip.BSize",
+                "usr": "s:8bsizetip5BSizeO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "BBodyParam",
+                "printedName": "bsizetip.BBodyParam",
+                "usr": "s:8bsizetip10BBodyParamV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8bsizetip12BSizeTipImplC14calculateByBMI8bodySizeAA0B0OAA10BBodyParamV_tFZ",
+            "mangledName": "$s8bsizetip12BSizeTipImplC14calculateByBMI8bodySizeAA0B0OAA10BBodyParamV_tFZ",
+            "moduleName": "bsizetip",
+            "static": true,
+            "isOpen": true,
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "random",
+            "printedName": "random()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "BSize",
+                "printedName": "bsizetip.BSize",
+                "usr": "s:8bsizetip5BSizeO"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8bsizetip12BSizeTipImplC6randomAA0B0OyFZ",
+            "mangledName": "$s8bsizetip12BSizeTipImplC6randomAA0B0OyFZ",
+            "moduleName": "bsizetip",
+            "static": true,
+            "isOpen": true,
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "BSizeTipImpl",
+                "printedName": "bsizetip.BSizeTipImpl",
+                "usr": "s:8bsizetip12BSizeTipImplC"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:8bsizetip12BSizeTipImplCACycfc",
+            "mangledName": "$s8bsizetip12BSizeTipImplCACycfc",
+            "moduleName": "bsizetip",
+            "implicit": true,
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "s:8bsizetip12BSizeTipImplC",
+        "mangledName": "$s8bsizetip12BSizeTipImplC",
+        "moduleName": "bsizetip",
+        "isOpen": true,
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
+        ]
+      },
+      {
+        "kind": "Function",
+        "name": "bmiFormula",
+        "printedName": "bmiFormula(weight:height:)",
+        "children": [
+          {
+            "kind": "TypeNominal",
+            "name": "Double",
+            "printedName": "Swift.Double",
+            "usr": "s:Sd"
+          },
+          {
+            "kind": "TypeNominal",
+            "name": "Int",
+            "printedName": "Swift.Int",
+            "usr": "s:Si"
+          },
+          {
+            "kind": "TypeNominal",
+            "name": "Int",
+            "printedName": "Swift.Int",
+            "usr": "s:Si"
+          }
+        ],
+        "declKind": "Func",
+        "usr": "s:8bsizetip10bmiFormula6weight6heightSdSi_SitF",
+        "mangledName": "$s8bsizetip10bmiFormula6weight6heightSdSi_SitF",
+        "moduleName": "bsizetip",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "funcSelfKind": "NonMutating"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "BMICalculator",
+        "printedName": "BMICalculator",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "bmiIndex",
+            "printedName": "bmiIndex",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(bsizetip.BMICalculator.Type) -> (Swift.Int, Swift.Int) -> bsizetip.BMICalculator",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(Swift.Int, Swift.Int) -> bsizetip.BMICalculator",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "BMICalculator",
+                        "printedName": "bsizetip.BMICalculator",
+                        "usr": "s:8bsizetip13BMICalculatorO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Tuple",
+                        "printedName": "(height: Swift.Int, weight: Swift.Int)",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Int",
+                            "printedName": "Swift.Int",
+                            "usr": "s:Si"
+                          },
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Int",
+                            "printedName": "Swift.Int",
+                            "usr": "s:Si"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "bsizetip.BMICalculator.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "BMICalculator",
+                        "printedName": "bsizetip.BMICalculator",
+                        "usr": "s:8bsizetip13BMICalculatorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:8bsizetip13BMICalculatorO8bmiIndexyACSi_SitcACmF",
+            "mangledName": "$s8bsizetip13BMICalculatorO8bmiIndexyACSi_SitcACmF",
+            "moduleName": "bsizetip",
+            "fixedbinaryorder": 0
+          },
+          {
+            "kind": "Var",
+            "name": "random",
+            "printedName": "random",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(bsizetip.BMICalculator.Type) -> bsizetip.BMICalculator",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "BMICalculator",
+                    "printedName": "bsizetip.BMICalculator",
+                    "usr": "s:8bsizetip13BMICalculatorO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "bsizetip.BMICalculator.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "BMICalculator",
+                        "printedName": "bsizetip.BMICalculator",
+                        "usr": "s:8bsizetip13BMICalculatorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:8bsizetip13BMICalculatorO6randomyA2CmF",
+            "mangledName": "$s8bsizetip13BMICalculatorO6randomyA2CmF",
+            "moduleName": "bsizetip",
+            "fixedbinaryorder": 1
+          },
+          {
+            "kind": "Function",
+            "name": "calculate",
+            "printedName": "calculate()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Double",
+                "printedName": "Swift.Double",
+                "usr": "s:Sd"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8bsizetip13BMICalculatorO9calculateSdyF",
+            "mangledName": "$s8bsizetip13BMICalculatorO9calculateSdyF",
+            "moduleName": "bsizetip",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:8bsizetip13BMICalculatorO",
+        "mangledName": "$s8bsizetip13BMICalculatorO",
+        "moduleName": "bsizetip",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "isEnumExhaustive": true,
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "BitwiseCopyable",
+            "printedName": "BitwiseCopyable",
+            "usr": "s:s15BitwiseCopyableP",
+            "mangledName": "$ss15BitwiseCopyableP"
+          }
+        ]
+      }
+    ],
+    "json_format_version": 8
+  },
+  "ConstValues": []
+}

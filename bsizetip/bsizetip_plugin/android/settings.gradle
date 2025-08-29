@@ -1,0 +1,3 @@
+rootProject.name = 'bsizetip_plugin'
+include ':bsizetip_android'
+project(':bsizetip_android').projectDir = file('../../bsizetip/bsizetip_android')

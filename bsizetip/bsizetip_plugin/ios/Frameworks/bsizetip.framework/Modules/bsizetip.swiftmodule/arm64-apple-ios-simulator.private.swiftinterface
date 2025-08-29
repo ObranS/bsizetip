@@ -1,0 +1,34 @@
+// swift-interface-format-version: 1.0
+// swift-compiler-version: Apple Swift version 6.1.2 effective-5.10 (swiftlang-6.1.2.1.2 clang-1700.0.13.5)
+// swift-module-flags: -target arm64-apple-ios18.5-simulator -enable-objc-interop -enable-library-evolution -swift-version 5 -enforce-exclusivity=checked -Onone -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name bsizetip
+// swift-module-flags-ignorable:  -interface-compiler-version 6.1.2
+import Foundation
+import Swift
+import _Concurrency
+import _StringProcessing
+import _SwiftConcurrencyShims
+public struct BBodyParam {
+  public let height: Swift.Int
+  public let weight: Swift.Int
+  public init(height: Swift.Int, weight: Swift.Int)
+}
+public enum BSize : Swift.CaseIterable {
+  case S, M, L, XL, XXL
+  public static func == (a: bsizetip.BSize, b: bsizetip.BSize) -> Swift.Bool
+  public typealias AllCases = [bsizetip.BSize]
+  nonisolated public static var allCases: [bsizetip.BSize] {
+    get
+  }
+  public func hash(into hasher: inout Swift.Hasher)
+  public var hashValue: Swift.Int {
+    get
+  }
+}
+public class BSizeTip {
+  public init()
+  public func calculateByBMI(bodySize: bsizetip.BBodyParam) -> bsizetip.BSize
+  public func random() -> bsizetip.BSize
+  @objc deinit
+}
+extension bsizetip.BSize : Swift.Equatable {}
+extension bsizetip.BSize : Swift.Hashable {}
