@@ -4,25 +4,25 @@ import 'package:bsizetip_plugin/bsizetip_plugin_platform_interface.dart';
 import 'package:bsizetip_plugin/bsizetip_plugin_method_channel.dart';
 import 'package:plugin_platform_interface/plugin_platform_interface.dart';
 
-class MockBsizetipPluginPlatform
+class MockBSizeTipPluginPlatform
     with MockPlatformInterfaceMixin
-    implements BsizetipPluginPlatform {
-
+    implements BSizeTipPluginPlatform {
   @override
   Future<String?> getPlatformVersion() => Future.value('42');
 }
 
 void main() {
-  final BsizetipPluginPlatform initialPlatform = BsizetipPluginPlatform.instance;
+  final BSizeTipPluginPlatform initialPlatform =
+      BSizeTipPluginPlatform.instance;
 
-  test('$MethodChannelBsizetipPlugin is the default instance', () {
-    expect(initialPlatform, isInstanceOf<MethodChannelBsizetipPlugin>());
+  test('$MethodChannelBSizeTipPlugin is the default instance', () {
+    expect(initialPlatform, isInstanceOf<MethodChannelBSizeTipPlugin>());
   });
 
   test('getPlatformVersion', () async {
-    BsizetipPlugin bsizetipPlugin = BsizetipPlugin();
-    MockBsizetipPluginPlatform fakePlatform = MockBsizetipPluginPlatform();
-    BsizetipPluginPlatform.instance = fakePlatform;
+    BSizeTipPlugin bsizetipPlugin = BSizeTipPlugin();
+    MockBSizeTipPluginPlatform fakePlatform = MockBSizeTipPluginPlatform();
+    BSizeTipPluginPlatform.instance = fakePlatform;
 
     expect(await bsizetipPlugin.getPlatformVersion(), '42');
   });

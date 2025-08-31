@@ -19,7 +19,7 @@ class _MyAppState extends State<MyApp> {
   String _platformVersion = 'Unknown';
   String _bmiResult = 'Not calculated';
   String _randomResult = 'Not generated';
-  final _bsizetipPlugin = BsizetipPlugin();
+  final _bsizetipPlugin = BSizeTipPlugin();
 
   @override
   void initState() {
@@ -35,7 +35,8 @@ class _MyAppState extends State<MyApp> {
     // We also handle the message potentially returning null.
     try {
       platformVersion =
-          await _bsizetipPlugin.getPlatformVersion() ?? 'Unknown platform version';
+          await _bsizetipPlugin.getPlatformVersion() ??
+          'Unknown platform version';
     } on PlatformException {
       platformVersion = 'Failed to get platform version.';
     }
@@ -53,16 +54,17 @@ class _MyAppState extends State<MyApp> {
   // Test BSizeTip methods with debug prints
   Future<void> testBSizeTipMethods() async {
     print('=== BSizeTip Flutter Debug Test ===');
-    
+
     // Test calculateBSizeFromBMI
     try {
       print('Testing calculateBSizeFromBMI with height=175, weight=70');
       final bmiResult = await _bsizetipPlugin.calculateBSizeFromBMI(175, 70);
       print('BMI Result: $bmiResult');
-      
+
       if (!mounted) return;
       setState(() {
-        _bmiResult = 'Height: 175cm, Weight: 70kg → Size: ${bmiResult ?? 'Error'}';
+        _bmiResult =
+            'Height: 175cm, Weight: 70kg → Size: ${bmiResult ?? 'Error'}';
       });
     } on PlatformException catch (e) {
       print('BMI Calculation Error: ${e.message}');
@@ -76,7 +78,7 @@ class _MyAppState extends State<MyApp> {
       print('Testing getRandomBSize');
       final randomResult = await _bsizetipPlugin.getRandomBSize();
       print('Random Result: $randomResult');
-      
+
       if (!mounted) return;
       setState(() {
         _randomResult = 'Random Size: ${randomResult ?? 'Error'}';
@@ -127,9 +129,7 @@ class _MyAppState extends State<MyApp> {
   Widget build(BuildContext context) {
     return MaterialApp(
       home: Scaffold(
-        appBar: AppBar(
-          title: const Text('BSizeTip Plugin Example'),
-        ),
+        appBar: AppBar(title: const Text('BSizeTip Plugin Example')),
         body: Padding(
           padding: const EdgeInsets.all(16.0),
           child: Column(
@@ -140,21 +140,21 @@ class _MyAppState extends State<MyApp> {
                 style: Theme.of(context).textTheme.headlineSmall,
               ),
               Text('$_platformVersion\n'),
-              
+
               Text(
                 'BMI Calculation:',
                 style: Theme.of(context).textTheme.headlineSmall,
               ),
               Text('$_bmiResult\n'),
-              
+
               Text(
                 'Random Size:',
                 style: Theme.of(context).textTheme.headlineSmall,
               ),
               Text('$_randomResult\n'),
-              
+
               const SizedBox(height: 20),
-              
+
               ElevatedButton(
                 onPressed: () async {
                   print('Manual test button pressed');
@@ -162,17 +162,21 @@ class _MyAppState extends State<MyApp> {
                 },
                 child: const Text('Run Tests Again'),
               ),
-              
+
               const SizedBox(height: 10),
-              
+
               ElevatedButton(
                 onPressed: () async {
                   print('Testing specific BMI: 180cm, 75kg');
                   try {
-                    final result = await _bsizetipPlugin.calculateBSizeFromBMI(180, 75);
+                    final result = await _bsizetipPlugin.calculateBSizeFromBMI(
+                      180,
+                      75,
+                    );
                     print('Result: $result');
                     setState(() {
-                      _bmiResult = 'Test: 180cm, 75kg → Size: ${result ?? 'Error'}';
+                      _bmiResult =
+                          'Test: 180cm, 75kg → Size: ${result ?? 'Error'}';
                     });
                   } catch (e) {
                     print('Error: $e');
@@ -183,9 +187,9 @@ class _MyAppState extends State<MyApp> {
                 },
                 child: const Text('Test 180cm, 75kg'),
               ),
-              
+
               const SizedBox(height: 10),
-              
+
               ElevatedButton(
                 onPressed: () async {
                   print('Getting new random size');
@@ -204,11 +208,9 @@ class _MyAppState extends State<MyApp> {
                 },
                 child: const Text('Get New Random Size'),
               ),
-              
-              const Expanded(
-                child: SizedBox(),
-              ),
-              
+
+              const Expanded(child: SizedBox()),
+
               const Text(
                 'Check debugger console for detailed logs',
                 style: TextStyle(fontStyle: FontStyle.italic),

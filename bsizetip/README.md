@@ -59,7 +59,7 @@ Size mapping:
 The app uses the BSizeTip plugin for size calculation:
 
 ```dart
-final _bsizetipPlugin = BsizetipPlugin();
+final _bsizetipPlugin = BSizeTipPlugin();
 
 // Calculate size based on BMI
 final recommendedSize = await _bsizetipPlugin.calculateBSizeFromBMI(height, weight);

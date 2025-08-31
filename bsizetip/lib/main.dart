@@ -13,10 +13,7 @@ class BSizeTipApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       title: 'BSizeTip Sample',
-      theme: ThemeData(
-        primarySwatch: Colors.blue,
-        useMaterial3: true,
-      ),
+      theme: ThemeData(primarySwatch: Colors.blue, useMaterial3: true),
       home: const SizeRecommendationScreen(),
     );
   }
@@ -26,7 +23,8 @@ class SizeRecommendationScreen extends StatefulWidget {
   const SizeRecommendationScreen({super.key});
 
   @override
-  State<SizeRecommendationScreen> createState() => _SizeRecommendationScreenState();
+  State<SizeRecommendationScreen> createState() =>
+      _SizeRecommendationScreenState();
 }
 
 class _SizeRecommendationScreenState extends State<SizeRecommendationScreen> {
@@ -34,7 +32,7 @@ class _SizeRecommendationScreenState extends State<SizeRecommendationScreen> {
   final TextEditingController _weightController = TextEditingController();
   final _formKey = GlobalKey<FormState>();
   bool _isLoading = false;
-  final _bsizetipPlugin = BsizetipPlugin();
+  final _bsizetipPlugin = BSizeTipPlugin();
 
   @override
   void dispose() {
@@ -55,19 +53,19 @@ class _SizeRecommendationScreenState extends State<SizeRecommendationScreen> {
     try {
       final height = int.parse(_heightController.text);
       final weight = int.parse(_weightController.text);
-      
-      final recommendedSize = await _bsizetipPlugin.calculateBSizeFromBMI(height, weight);
-      
+
+      final recommendedSize = await _bsizetipPlugin.calculateBSizeFromBMI(
+        height,
+        weight,
+      );
+
       if (mounted) {
         _showRecommendationDialog(recommendedSize ?? 'Unknown');
       }
     } catch (e) {
       if (mounted) {
         ScaffoldMessenger.of(context).showSnackBar(
-          SnackBar(
-            content: Text('Error: $e'),
-            backgroundColor: Colors.red,
-          ),
+          SnackBar(content: Text('Error: $e'), backgroundColor: Colors.red),
         );
       }
     } finally {
@@ -137,15 +135,16 @@ class _SizeRecommendationScreenState extends State<SizeRecommendationScreen> {
                     children: [
                       Text(
                         'Find Your Perfect Fit',
-                        style: Theme.of(context).textTheme.headlineSmall?.copyWith(
-                          fontWeight: FontWeight.bold,
-                        ),
+                        style: Theme.of(context).textTheme.headlineSmall
+                            ?.copyWith(fontWeight: FontWeight.bold),
                       ),
                       const SizedBox(height: 24),
                       TextFormField(
                         controller: _heightController,
                         keyboardType: TextInputType.number,
-                        inputFormatters: [FilteringTextInputFormatter.digitsOnly],
+                        inputFormatters: [
+                          FilteringTextInputFormatter.digitsOnly,
+                        ],
                         decoration: const InputDecoration(
                           labelText: 'Height (cm)',
                           border: OutlineInputBorder(),
@@ -166,7 +165,9 @@ class _SizeRecommendationScreenState extends State<SizeRecommendationScreen> {
                       TextFormField(
                         controller: _weightController,
                         keyboardType: TextInputType.number,
-                        inputFormatters: [FilteringTextInputFormatter.digitsOnly],
+                        inputFormatters: [
+                          FilteringTextInputFormatter.digitsOnly,
+                        ],
                         decoration: const InputDecoration(
                           labelText: 'Weight (kg)',
                           border: OutlineInputBorder(),
@@ -227,9 +228,8 @@ class _SizeRecommendationScreenState extends State<SizeRecommendationScreen> {
                       const SizedBox(height: 8),
                       Text(
                         'Size Recommendation',
-                        style: Theme.of(context).textTheme.titleMedium?.copyWith(
-                          fontWeight: FontWeight.bold,
-                        ),
+                        style: Theme.of(context).textTheme.titleMedium
+                            ?.copyWith(fontWeight: FontWeight.bold),
                       ),
                       const SizedBox(height: 8),
                       const Text(

@@ -48,7 +48,7 @@ import 'package:bsizetip_plugin/bsizetip_plugin.dart';
 ### Initialize the Plugin
 
 ```dart
-final _bsizetipPlugin = BsizetipPlugin();
+final _bsizetipPlugin = BSizeTipPlugin();
 ```
 
 ## API Reference
@@ -141,7 +141,7 @@ class SizeRecommendationWidget extends StatefulWidget {
 }
 
 class _SizeRecommendationWidgetState extends State<SizeRecommendationWidget> {
-  final _plugin = BsizetipPlugin();
+  final _plugin = BSizeTipPlugin();
   final _heightController = TextEditingController();
   final _weightController = TextEditingController();
   String? _recommendedSize;
@@ -325,7 +325,7 @@ try {
 
 ### Android  
 - **Language**: Kotlin
-- **Location**: `android/src/main/kotlin/com/bsizetip/plugin/bsizetip_plugin/BsizetipPlugin.kt`
+- **Location**: `android/src/main/kotlin/com/bsizetip/plugin/bsizetip_plugin/BSizeTipPlugin.kt`
 - **Native Library**: Links to iOS implementation via method channels
 
 ## Testing

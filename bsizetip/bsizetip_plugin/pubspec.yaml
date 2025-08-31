@@ -36,7 +36,7 @@ flutter:
     platforms:
       android:
         package: com.bsizetip.plugin.bsizetip_plugin
-        pluginClass: BsizetipPlugin
+        pluginClass: BSizeTipPlugin
       ios:
         pluginClass: BSizeTipPlugin
 

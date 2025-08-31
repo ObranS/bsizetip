@@ -1,16 +1,18 @@
-
 import 'bsizetip_plugin_platform_interface.dart';
 
-class BsizetipPlugin {
+class BSizeTipPlugin {
   Future<String?> getPlatformVersion() {
-    return BsizetipPluginPlatform.instance.getPlatformVersion();
+    return BSizeTipPluginPlatform.instance.getPlatformVersion();
   }
 
   Future<String?> calculateBSizeFromBMI(int height, int weight) {
-    return BsizetipPluginPlatform.instance.calculateBSizeFromBMI(height, weight);
+    return BSizeTipPluginPlatform.instance.calculateBSizeFromBMI(
+      height,
+      weight,
+    );
   }
 
   Future<String?> getRandomBSize() {
-    return BsizetipPluginPlatform.instance.getRandomBSize();
+    return BSizeTipPluginPlatform.instance.getRandomBSize();
   }
 }
