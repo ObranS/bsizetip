@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "com.bsizetip.bsizetip_android-release-27:/layout-watch-v20/abc_alert_dialog_title_material.xml",
+        "source": "com.bsizetip.bsizetip_android-appcompat-1.6.1-21:/layout-watch-v20/abc_alert_dialog_title_material.xml"
+    },
+    {
+        "merged": "com.bsizetip.bsizetip_android-release-27:/layout-watch-v20/abc_alert_dialog_button_bar_material.xml",
+        "source": "com.bsizetip.bsizetip_android-appcompat-1.6.1-21:/layout-watch-v20/abc_alert_dialog_button_bar_material.xml"
+    }
+]

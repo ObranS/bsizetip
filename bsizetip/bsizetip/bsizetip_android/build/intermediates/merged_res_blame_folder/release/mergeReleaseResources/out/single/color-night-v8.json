@@ -1,0 +1,14 @@
+[
+    {
+        "merged": "com.bsizetip.bsizetip_android-release-27:/color-night-v8/material_timepicker_button_stroke.xml",
+        "source": "com.bsizetip.bsizetip_android-material-1.9.0-23:/color-night-v8/material_timepicker_button_stroke.xml"
+    },
+    {
+        "merged": "com.bsizetip.bsizetip_android-release-27:/color-night-v8/material_timepicker_modebutton_tint.xml",
+        "source": "com.bsizetip.bsizetip_android-material-1.9.0-23:/color-night-v8/material_timepicker_modebutton_tint.xml"
+    },
+    {
+        "merged": "com.bsizetip.bsizetip_android-release-27:/color-night-v8/material_timepicker_clockface.xml",
+        "source": "com.bsizetip.bsizetip_android-material-1.9.0-23:/color-night-v8/material_timepicker_clockface.xml"
+    }
+]
