@@ -3,7 +3,12 @@ package com.bsizetip
 import kotlin.random.Random
 
 internal fun bmiFormula(weight: Int, height: Int): Double {
-    return weight.toDouble() / (height.toDouble() * height.toDouble())
+    val dheight = height.toDouble()
+    val dweight = weight.toDouble()
+
+    val heightM = dheight / 100.0
+
+    return dweight / (heightM * heightM)
 }
 
 internal sealed class BMICalculator {
