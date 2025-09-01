@@ -1,14 +1,14 @@
 [
     {
-        "merged": "com.bsizetip.bsizetip_android-release-27:/layout-land/material_timepicker.xml",
-        "source": "com.bsizetip.bsizetip_android-material-1.9.0-23:/layout-land/material_timepicker.xml"
+        "merged": "com.bsizetip-release-27:/layout-land/material_timepicker.xml",
+        "source": "com.bsizetip-material-1.9.0-19:/layout-land/material_timepicker.xml"
     },
     {
-        "merged": "com.bsizetip.bsizetip_android-release-27:/layout-land/material_clock_period_toggle_land.xml",
-        "source": "com.bsizetip.bsizetip_android-material-1.9.0-23:/layout-land/material_clock_period_toggle_land.xml"
+        "merged": "com.bsizetip-release-27:/layout-land/material_clock_period_toggle_land.xml",
+        "source": "com.bsizetip-material-1.9.0-19:/layout-land/material_clock_period_toggle_land.xml"
     },
     {
-        "merged": "com.bsizetip.bsizetip_android-release-27:/layout-land/mtrl_picker_header_dialog.xml",
-        "source": "com.bsizetip.bsizetip_android-material-1.9.0-23:/layout-land/mtrl_picker_header_dialog.xml"
+        "merged": "com.bsizetip-release-27:/layout-land/mtrl_picker_header_dialog.xml",
+        "source": "com.bsizetip-material-1.9.0-19:/layout-land/mtrl_picker_header_dialog.xml"
     }
 ]

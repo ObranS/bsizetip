@@ -1,10 +1,10 @@
 {
     "logs": [
         {
-            "outputFile": "com.bsizetip.bsizetip_android-mergeReleaseResources-25:/values-ldrtl-v17/values-ldrtl-v17.xml",
+            "outputFile": "com.bsizetip-release-27:/values-ldrtl-v17/values-ldrtl-v17.xml",
             "map": [
                 {
-                    "source": "/Users/olegs/.gradle/caches/9.0.0/transforms/fc9e888faaa87ebc20f09f68bf64baf2/transformed/material-1.9.0/res/values-ldrtl-v17/values-ldrtl-v17.xml",
+                    "source": "/Users/olegs/.gradle/caches/9.0-milestone-1/transforms/cb8a9747a3a01658a72db66e57efc597/transformed/material-1.9.0/res/values-ldrtl-v17/values-ldrtl-v17.xml",
                     "from": {
                         "startLines": "2,3",
                         "startColumns": "4,4",
@@ -16,10 +16,10 @@
             ]
         },
         {
-            "outputFile": "com.bsizetip.bsizetip_android-release-27:/values-ldrtl-v17/values-ldrtl-v17.xml",
+            "outputFile": "com.bsizetip-mergeReleaseResources-25:/values-ldrtl-v17/values-ldrtl-v17.xml",
             "map": [
                 {
-                    "source": "/Users/olegs/.gradle/caches/9.0.0/transforms/fc9e888faaa87ebc20f09f68bf64baf2/transformed/material-1.9.0/res/values-ldrtl-v17/values-ldrtl-v17.xml",
+                    "source": "/Users/olegs/.gradle/caches/9.0-milestone-1/transforms/cb8a9747a3a01658a72db66e57efc597/transformed/material-1.9.0/res/values-ldrtl-v17/values-ldrtl-v17.xml",
                     "from": {
                         "startLines": "2,3",
                         "startColumns": "4,4",

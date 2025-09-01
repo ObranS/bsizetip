@@ -1,10 +1,10 @@
 [
     {
-        "merged": "com.bsizetip.bsizetip_android-release-27:/animator-v21/design_appbar_state_list_animator.xml",
-        "source": "com.bsizetip.bsizetip_android-material-1.9.0-23:/animator-v21/design_appbar_state_list_animator.xml"
+        "merged": "com.bsizetip-release-27:/animator-v21/m3_appbar_state_list_animator.xml",
+        "source": "com.bsizetip-material-1.9.0-19:/animator-v21/m3_appbar_state_list_animator.xml"
     },
     {
-        "merged": "com.bsizetip.bsizetip_android-release-27:/animator-v21/m3_appbar_state_list_animator.xml",
-        "source": "com.bsizetip.bsizetip_android-material-1.9.0-23:/animator-v21/m3_appbar_state_list_animator.xml"
+        "merged": "com.bsizetip-release-27:/animator-v21/design_appbar_state_list_animator.xml",
+        "source": "com.bsizetip-material-1.9.0-19:/animator-v21/design_appbar_state_list_animator.xml"
     }
 ]

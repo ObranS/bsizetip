@@ -1,10 +1,10 @@
 {
     "logs": [
         {
-            "outputFile": "com.bsizetip.bsizetip_android-mergeReleaseResources-25:/values-v23/values-v23.xml",
+            "outputFile": "com.bsizetip-release-27:/values-v23/values-v23.xml",
             "map": [
                 {
-                    "source": "/Users/olegs/.gradle/caches/9.0.0/transforms/d692bfc7d753dfa1e3f86421d4e11f60/transformed/appcompat-1.6.1/res/values-v23/values-v23.xml",
+                    "source": "/Users/olegs/.gradle/caches/9.0-milestone-1/transforms/31fa4d617a74bef92559a65cec70a263/transformed/appcompat-1.6.1/res/values-v23/values-v23.xml",
                     "from": {
                         "startLines": "2,3,4,5,6,20,34,35,36,39,43,44,45,46",
                         "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4,4,4",
@@ -15,7 +15,7 @@
                     }
                 },
                 {
-                    "source": "/Users/olegs/.gradle/caches/9.0.0/transforms/5199aa86db70b408a3fa8f22cf4c9a2d/transformed/cardview-1.0.0/res/values-v23/values-v23.xml",
+                    "source": "/Users/olegs/.gradle/caches/9.0-milestone-1/transforms/99e4a0ef839f82c8fb257229a2da6bc5/transformed/cardview-1.0.0/res/values-v23/values-v23.xml",
                     "from": {
                         "startLines": "2",
                         "startColumns": "4",
@@ -34,7 +34,7 @@
                     }
                 },
                 {
-                    "source": "/Users/olegs/.gradle/caches/9.0.0/transforms/fc9e888faaa87ebc20f09f68bf64baf2/transformed/material-1.9.0/res/values-v23/values-v23.xml",
+                    "source": "/Users/olegs/.gradle/caches/9.0-milestone-1/transforms/cb8a9747a3a01658a72db66e57efc597/transformed/material-1.9.0/res/values-v23/values-v23.xml",
                     "from": {
                         "startLines": "2,5,8,13,17,20,23,26,31,34,38",
                         "startColumns": "4,4,4,4,4,4,4,4,4,4,4",
@@ -55,10 +55,10 @@
             ]
         },
         {
-            "outputFile": "com.bsizetip.bsizetip_android-release-27:/values-v23/values-v23.xml",
+            "outputFile": "com.bsizetip-mergeReleaseResources-25:/values-v23/values-v23.xml",
             "map": [
                 {
-                    "source": "/Users/olegs/.gradle/caches/9.0.0/transforms/d692bfc7d753dfa1e3f86421d4e11f60/transformed/appcompat-1.6.1/res/values-v23/values-v23.xml",
+                    "source": "/Users/olegs/.gradle/caches/9.0-milestone-1/transforms/31fa4d617a74bef92559a65cec70a263/transformed/appcompat-1.6.1/res/values-v23/values-v23.xml",
                     "from": {
                         "startLines": "2,3,4,5,6,20,34,35,36,39,43,44,45,46",
                         "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4,4,4",
@@ -69,7 +69,7 @@
                     }
                 },
                 {
-                    "source": "/Users/olegs/.gradle/caches/9.0.0/transforms/5199aa86db70b408a3fa8f22cf4c9a2d/transformed/cardview-1.0.0/res/values-v23/values-v23.xml",
+                    "source": "/Users/olegs/.gradle/caches/9.0-milestone-1/transforms/99e4a0ef839f82c8fb257229a2da6bc5/transformed/cardview-1.0.0/res/values-v23/values-v23.xml",
                     "from": {
                         "startLines": "2",
                         "startColumns": "4",
@@ -88,7 +88,7 @@
                     }
                 },
                 {
-                    "source": "/Users/olegs/.gradle/caches/9.0.0/transforms/fc9e888faaa87ebc20f09f68bf64baf2/transformed/material-1.9.0/res/values-v23/values-v23.xml",
+                    "source": "/Users/olegs/.gradle/caches/9.0-milestone-1/transforms/cb8a9747a3a01658a72db66e57efc597/transformed/material-1.9.0/res/values-v23/values-v23.xml",
                     "from": {
                         "startLines": "2,5,8,13,17,20,23,26,31,34,38",
                         "startColumns": "4,4,4,4,4,4,4,4,4,4,4",

@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "com.example.bsizetip-release-32:/mipmap-xxhdpi-v4/ic_launcher.webp",
+        "source": "com.example.bsizetip-main-33:/mipmap-xxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.bsizetip-release-32:/mipmap-xxhdpi-v4/ic_launcher_round.webp",
+        "source": "com.example.bsizetip-main-33:/mipmap-xxhdpi/ic_launcher_round.webp"
+    }
+]

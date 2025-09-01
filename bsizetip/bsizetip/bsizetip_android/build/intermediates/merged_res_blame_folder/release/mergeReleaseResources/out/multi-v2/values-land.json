@@ -1,10 +1,10 @@
 {
     "logs": [
         {
-            "outputFile": "com.bsizetip.bsizetip_android-mergeReleaseResources-25:/values-land/values-land.xml",
+            "outputFile": "com.bsizetip-mergeReleaseResources-25:/values-land/values-land.xml",
             "map": [
                 {
-                    "source": "/Users/olegs/.gradle/caches/9.0.0/transforms/fc9e888faaa87ebc20f09f68bf64baf2/transformed/material-1.9.0/res/values-land/values-land.xml",
+                    "source": "/Users/olegs/.gradle/caches/9.0-milestone-1/transforms/cb8a9747a3a01658a72db66e57efc597/transformed/material-1.9.0/res/values-land/values-land.xml",
                     "from": {
                         "startLines": "2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,26,35,40",
                         "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4",
@@ -23,7 +23,7 @@
                     }
                 },
                 {
-                    "source": "/Users/olegs/.gradle/caches/9.0.0/transforms/d692bfc7d753dfa1e3f86421d4e11f60/transformed/appcompat-1.6.1/res/values-land/values-land.xml",
+                    "source": "/Users/olegs/.gradle/caches/9.0-milestone-1/transforms/31fa4d617a74bef92559a65cec70a263/transformed/appcompat-1.6.1/res/values-land/values-land.xml",
                     "from": {
                         "startLines": "2,3,4",
                         "startColumns": "4,4,4",
@@ -35,10 +35,10 @@
             ]
         },
         {
-            "outputFile": "com.bsizetip.bsizetip_android-release-27:/values-land/values-land.xml",
+            "outputFile": "com.bsizetip-release-27:/values-land/values-land.xml",
             "map": [
                 {
-                    "source": "/Users/olegs/.gradle/caches/9.0.0/transforms/fc9e888faaa87ebc20f09f68bf64baf2/transformed/material-1.9.0/res/values-land/values-land.xml",
+                    "source": "/Users/olegs/.gradle/caches/9.0-milestone-1/transforms/cb8a9747a3a01658a72db66e57efc597/transformed/material-1.9.0/res/values-land/values-land.xml",
                     "from": {
                         "startLines": "2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,26,35,40",
                         "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4",
@@ -57,7 +57,7 @@
                     }
                 },
                 {
-                    "source": "/Users/olegs/.gradle/caches/9.0.0/transforms/d692bfc7d753dfa1e3f86421d4e11f60/transformed/appcompat-1.6.1/res/values-land/values-land.xml",
+                    "source": "/Users/olegs/.gradle/caches/9.0-milestone-1/transforms/31fa4d617a74bef92559a65cec70a263/transformed/appcompat-1.6.1/res/values-land/values-land.xml",
                     "from": {
                         "startLines": "2,3,4",
                         "startColumns": "4,4,4",

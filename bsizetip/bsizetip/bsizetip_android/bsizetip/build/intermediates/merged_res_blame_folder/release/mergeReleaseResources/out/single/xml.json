@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "com.example.bsizetip-release-32:/xml/data_extraction_rules.xml",
+        "source": "com.example.bsizetip-main-33:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.example.bsizetip-release-32:/xml/backup_rules.xml",
+        "source": "com.example.bsizetip-main-33:/xml/backup_rules.xml"
+    }
+]

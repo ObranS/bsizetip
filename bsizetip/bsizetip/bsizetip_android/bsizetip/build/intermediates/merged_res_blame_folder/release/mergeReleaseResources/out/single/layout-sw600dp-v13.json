@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "com.example.bsizetip-release-32:/layout-sw600dp-v13/mtrl_layout_snackbar.xml",
+        "source": "com.example.bsizetip-material-1.12.0-28:/layout-sw600dp-v13/mtrl_layout_snackbar.xml"
+    },
+    {
+        "merged": "com.example.bsizetip-release-32:/layout-sw600dp-v13/design_layout_snackbar.xml",
+        "source": "com.example.bsizetip-material-1.12.0-28:/layout-sw600dp-v13/design_layout_snackbar.xml"
+    }
+]

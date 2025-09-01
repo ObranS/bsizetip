@@ -1,10 +1,10 @@
 [
     {
-        "merged": "com.bsizetip.bsizetip_android-release-27:/layout-sw600dp-v13/mtrl_layout_snackbar.xml",
-        "source": "com.bsizetip.bsizetip_android-material-1.9.0-23:/layout-sw600dp-v13/mtrl_layout_snackbar.xml"
+        "merged": "com.bsizetip-release-27:/layout-sw600dp-v13/mtrl_layout_snackbar.xml",
+        "source": "com.bsizetip-material-1.9.0-19:/layout-sw600dp-v13/mtrl_layout_snackbar.xml"
     },
     {
-        "merged": "com.bsizetip.bsizetip_android-release-27:/layout-sw600dp-v13/design_layout_snackbar.xml",
-        "source": "com.bsizetip.bsizetip_android-material-1.9.0-23:/layout-sw600dp-v13/design_layout_snackbar.xml"
+        "merged": "com.bsizetip-release-27:/layout-sw600dp-v13/design_layout_snackbar.xml",
+        "source": "com.bsizetip-material-1.9.0-19:/layout-sw600dp-v13/design_layout_snackbar.xml"
     }
 ]

@@ -1,10 +1,10 @@
 [
     {
-        "merged": "com.bsizetip.bsizetip_android-release-27:/layout-v26/mtrl_calendar_month.xml",
-        "source": "com.bsizetip.bsizetip_android-material-1.9.0-23:/layout-v26/mtrl_calendar_month.xml"
+        "merged": "com.bsizetip-release-27:/layout-v26/abc_screen_toolbar.xml",
+        "source": "com.bsizetip-appcompat-1.6.1-4:/layout-v26/abc_screen_toolbar.xml"
     },
     {
-        "merged": "com.bsizetip.bsizetip_android-release-27:/layout-v26/abc_screen_toolbar.xml",
-        "source": "com.bsizetip.bsizetip_android-appcompat-1.6.1-21:/layout-v26/abc_screen_toolbar.xml"
+        "merged": "com.bsizetip-release-27:/layout-v26/mtrl_calendar_month.xml",
+        "source": "com.bsizetip-material-1.9.0-19:/layout-v26/mtrl_calendar_month.xml"
     }
 ]

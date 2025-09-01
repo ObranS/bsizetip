@@ -1,10 +1,10 @@
 {
     "logs": [
         {
-            "outputFile": "com.bsizetip.bsizetip_android-release-27:/values-v26/values-v26.xml",
+            "outputFile": "com.bsizetip-mergeReleaseResources-25:/values-v26/values-v26.xml",
             "map": [
                 {
-                    "source": "/Users/olegs/.gradle/caches/9.0.0/transforms/d692bfc7d753dfa1e3f86421d4e11f60/transformed/appcompat-1.6.1/res/values-v26/values-v26.xml",
+                    "source": "/Users/olegs/.gradle/caches/9.0-milestone-1/transforms/31fa4d617a74bef92559a65cec70a263/transformed/appcompat-1.6.1/res/values-v26/values-v26.xml",
                     "from": {
                         "startLines": "2,3,4,8,12,16",
                         "startColumns": "4,4,4,4,4,4",
@@ -17,10 +17,10 @@
             ]
         },
         {
-            "outputFile": "com.bsizetip.bsizetip_android-mergeReleaseResources-25:/values-v26/values-v26.xml",
+            "outputFile": "com.bsizetip-release-27:/values-v26/values-v26.xml",
             "map": [
                 {
-                    "source": "/Users/olegs/.gradle/caches/9.0.0/transforms/d692bfc7d753dfa1e3f86421d4e11f60/transformed/appcompat-1.6.1/res/values-v26/values-v26.xml",
+                    "source": "/Users/olegs/.gradle/caches/9.0-milestone-1/transforms/31fa4d617a74bef92559a65cec70a263/transformed/appcompat-1.6.1/res/values-v26/values-v26.xml",
                     "from": {
                         "startLines": "2,3,4,8,12,16",
                         "startColumns": "4,4,4,4,4,4",
