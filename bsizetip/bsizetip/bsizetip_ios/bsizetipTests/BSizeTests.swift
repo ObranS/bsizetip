@@ -284,11 +284,45 @@ final class BSizeTests: XCTestCase {
     func testFromBMI_ExtremelyLargeWeight_HandlesGracefully() throws {
         // Given: Extremely large weight
         let bmiCalculator = BMICalculator.bmiIndex(height: 170, weight: 1000)
-        
+
         // When
         let result = BSize.fromBMI(bmiCalculator: bmiCalculator)
-        
+
         // Then
         XCTAssertTrue(BSize.allCases.contains(result))
+    }
+
+    // MARK: - BMI Range Boundary Regression Tests
+
+    func testFromBMI_BMIInGapBelow25_ReturnsM_NotXL() throws {
+        // Regression: Android used 18.5..24.9 (closed), iOS used 18.5..<24.9 (excluded 24.9).
+        // BMI values in (24.9, 25.0) fell to else/default → wrongly returned XL.
+        // height=164, weight=67 → BMI = 67/(1.64^2) ≈ 24.91 → must be M
+        let calc = BMICalculator.bmiIndex(height: 164, weight: 67)
+        let bmi = calc.calculate()
+        XCTAssertGreaterThan(bmi, 24.9)
+        XCTAssertLessThan(bmi, 25.0)
+        XCTAssertEqual(BSize.fromBMI(bmiCalculator: calc), .M,
+                       "BMI in (24.9, 25.0) must return M, not XL")
+    }
+
+    func testFromBMI_BMIExactly25_ReturnsL() throws {
+        // BMI exactly 25.0 is the boundary — must return L, not M
+        // height=160, weight=64 → BMI = 64/(1.6^2) = 64/2.56 = 25.0
+        let calc = BMICalculator.bmiIndex(height: 160, weight: 64)
+        XCTAssertEqual(calc.calculate(), 25.0, accuracy: 0.001)
+        XCTAssertEqual(BSize.fromBMI(bmiCalculator: calc), .L,
+                       "BMI exactly 25.0 must return L")
+    }
+
+    func testFromBMI_BMIInGapBelow30_ReturnsL_NotXL() throws {
+        // Regression: range 25.0..<29.9 excluded values near 29.9–30.0.
+        // height=166, weight=82 → BMI = 82/(1.66^2) ≈ 29.76 → must be L
+        let calc = BMICalculator.bmiIndex(height: 166, weight: 82)
+        let bmi = calc.calculate()
+        XCTAssertGreaterThanOrEqual(bmi, 25.0)
+        XCTAssertLessThan(bmi, 30.0)
+        XCTAssertEqual(BSize.fromBMI(bmiCalculator: calc), .L,
+                       "BMI in [25.0, 30.0) must return L, not XL")
     }
 }
