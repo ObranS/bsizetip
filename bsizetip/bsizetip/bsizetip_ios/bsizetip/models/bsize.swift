@@ -24,10 +24,10 @@ public enum BSize: CaseIterable {
         case ..<18.5:
             return .S
             
-        case 18.5..<24.9:
+        case 18.5..<25.0:
             return .M
-            
-        case 25.0..<29.9:
+
+        case 25.0..<30.0:
             return .L
             
         default:
